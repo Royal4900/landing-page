@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>BrightStart Labs | Learn, Build, Launch</title>
+    <meta
+      name="description"
+      content="BrightStart Labs helps creators and entrepreneurs launch responsive web experiences through curated lessons, live workshops, and community support."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#top">
+          <span class="brand__icon" aria-hidden="true">✹</span>
+          <span class="brand__name">BrightStart Labs</span>
+        </a>
+
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+        <label for="nav-toggle" class="nav-toggle__label" aria-label="Menu">
+          <span></span>
+        </label>
+
+        <nav class="site-nav" aria-label="Primary">
+          <ul>
+            <li><a href="#programs">Programs</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#community">Community</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+          </ul>
+        </nav>
+        <a class="header-cta button button--ghost" href="#join">Sign In</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="top">
+        <div class="container hero__content">
+          <div class="hero__text">
+            <p class="eyebrow">Build Faster, Launch Smarter</p>
+            <h1>Launch your next big idea with confidence.</h1>
+            <p>
+              Master responsive design, product strategy, and user-first thinking
+              through guided lessons and weekly office hours. Join a community of
+              makers turning sketches into shipped products.
+            </p>
+            <div class="hero__actions">
+              <a class="button button--primary" href="#join">Start Free Trial</a>
+              <a class="button button--ghost" href="#tour">Take a Tour</a>
+            </div>
+            <div class="hero__stats" role="list">
+              <div class="hero__stat" role="listitem">
+                <span class="hero__stat-value">4.9/5</span>
+                <span class="hero__stat-label">Average rating</span>
+              </div>
+              <div class="hero__stat" role="listitem">
+                <span class="hero__stat-value">15K+</span>
+                <span class="hero__stat-label">Projects launched</span>
+              </div>
+              <div class="hero__stat" role="listitem">
+                <span class="hero__stat-value">120+</span>
+                <span class="hero__stat-label">Mentor sessions</span>
+              </div>
+            </div>
+          </div>
+          <div class="hero__visual">
+            <div class="hero-card">
+              <div class="hero-card__header">
+                <div>
+                  <h2>Next cohort kicks off</h2>
+                  <p>Dec 2 &mdash; Remote friendly</p>
+                </div>
+                <span class="status-badge">Open</span>
+              </div>
+              <ul class="hero-card__list">
+                <li>
+                  <span>Responsive Web Foundations</span>
+                  <span class="hero-card__badge">Beginner</span>
+                </li>
+                <li>
+                  <span>Design to Dev Systems</span>
+                  <span class="hero-card__badge">Intermediate</span>
+                </li>
+                <li>
+                  <span>Launch Week Playbook</span>
+                  <span class="hero-card__badge">All Levels</span>
+                </li>
+              </ul>
+              <a class="button button--primary button--block" href="#join"
+                >Reserve your seat</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="features">
+        <div class="container section__header">
+          <p class="eyebrow">Why builders choose us</p>
+          <h2>Everything you need to go from idea to launch</h2>
+          <p>
+            Curated curriculum, hands-on workshops, and an active community keep
+            you learning fast and shipping faster.
+          </p>
+        </div>
+        <div class="container feature-grid">
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">🎓</div>
+            <h3>Guided learning paths</h3>
+            <p>
+              Follow step-by-step paths with lessons, templates, and check-ins so
+              you stay on track with your goals.
+            </p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">🛠️</div>
+            <h3>Build-along workshops</h3>
+            <p>
+              Join weekly live sessions where mentors review designs, debug code,
+              and help ship real features.
+            </p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">🤝</div>
+            <h3>Collaborative community</h3>
+            <p>
+              Connect with peers in accountability squads, share progress, and get
+              feedback as you build.
+            </p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">📈</div>
+            <h3>Launch support</h3>
+            <p>
+              Access launch checklists, marketing frameworks, and mentor review
+              before you ship to the world.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section--alt" id="programs">
+        <div class="container section__header">
+          <p class="eyebrow">Programs built for every stage</p>
+          <h2>Pick the plan that matches your momentum</h2>
+        </div>
+        <div class="container tier-grid">
+          <article class="tier-card">
+            <h3>Starter</h3>
+            <p class="tier-card__price">$19<span>/mo</span></p>
+            <ul class="tier-card__features">
+              <li>Weekly skill challenge</li>
+              <li>Private Discord community</li>
+              <li>Curated resource drops</li>
+            </ul>
+            <a class="button button--ghost button--block" href="#join"
+              >Choose Starter</a
+            >
+          </article>
+          <article class="tier-card tier-card--highlight" id="pricing">
+            <div class="tier-card__badge">Most Popular</div>
+            <h3>Builder</h3>
+            <p class="tier-card__price">$49<span>/mo</span></p>
+            <ul class="tier-card__features">
+              <li>All Starter benefits</li>
+              <li>Weekly mentor office hours</li>
+              <li>Project feedback sessions</li>
+              <li>Launch playbook templates</li>
+            </ul>
+            <a class="button button--primary button--block" href="#join"
+              >Choose Builder</a
+            >
+          </article>
+          <article class="tier-card">
+            <h3>Studio</h3>
+            <p class="tier-card__price">$129<span>/mo</span></p>
+            <ul class="tier-card__features">
+              <li>Personalized roadmap</li>
+              <li>Dedicated mentor pairing</li>
+              <li>Bi-weekly product review</li>
+              <li>Launch marketing support</li>
+            </ul>
+            <a class="button button--ghost button--block" href="#join"
+              >Choose Studio</a
+            >
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="community">
+        <div class="container testimonials">
+          <article class="testimonial-card">
+            <p class="testimonial-card__quote">
+              “I went from sketches to shipping a full MVP in six weeks. The
+              mentors at BrightStart Labs gave me clear feedback at every step.”
+            </p>
+            <p class="testimonial-card__author">
+              <span>Devon Miles</span> · Founder, Northwind Apps
+            </p>
+          </article>
+          <article class="testimonial-card">
+            <p class="testimonial-card__quote">
+              “The accountability squads are a game changer. My team and I shipped
+              weekly updates and hit our launch deadline ahead of schedule.”
+            </p>
+            <p class="testimonial-card__author">
+              <span>Priya Raman</span> · Product Designer, Lumen
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section--cta" id="join">
+        <div class="container join-card">
+          <div class="join-card__text">
+            <p class="eyebrow">Limited seats remaining</p>
+            <h2>Join the next BrightStart Labs cohort</h2>
+            <p>
+              Enroll today and get instant access to the curriculum, mentor
+              support, and the tools you need to build resilient, responsive
+              products.
+            </p>
+          </div>
+          <form class="join-card__form" aria-label="Join the waitlist">
+            <label class="sr-only" for="email">Email address</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="you@example.com"
+              required
+            />
+            <button type="submit" class="button button--primary">
+              Get Started
+            </button>
+            <p class="join-card__hint">
+              We respect your inbox. Unsubscribe any time.
+            </p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <a class="brand brand--footer" href="#top">
+            <span class="brand__icon" aria-hidden="true">✹</span>
+            <span class="brand__name">BrightStart Labs</span>
+          </a>
+          <p>
+            Helping builders craft beautiful, responsive experiences since 2016.
+          </p>
+        </div>
+        <div class="footer-nav">
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="#programs">Programs</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#community">Community</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+          </ul>
+        </div>
+        <div class="footer-nav">
+          <h3>Resources</h3>
+          <ul>
+            <li><a href="#tour">Product tour</a></li>
+            <li><a href="#join">Getting started</a></li>
+            <li><a href="#">Success stories</a></li>
+            <li><a href="#">Help center</a></li>
+          </ul>
+        </div>
+        <div class="footer-social">
+          <h3>Connect</h3>
+          <ul>
+            <li><a href="#"><span aria-hidden="true">𝕏</span> Twitter</a></li>
+            <li><a href="#"><span aria-hidden="true">in</span> LinkedIn</a></li>
+            <li>
+              <a href="#"><span aria-hidden="true">▶</span> YouTube</a>
+            </li>
+            <li><a href="#"><span aria-hidden="true">✉</span> Newsletter</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <p>© <span id="year"></span> BrightStart Labs. All rights reserved.</p>
+        <div class="footer-links">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="#">Accessibility</a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const yearEl = document.getElementById("year");
+      if (yearEl) {
+        yearEl.textContent = new Date().getFullYear();
+      }
+    </script>
+  </body>
+</html>
+
